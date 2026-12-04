@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**71 internships and co-ops** and **50 new grad and entry-level jobs** as of December 4, 2026.
+**64 internships and co-ops** and **51 new grad and entry-level jobs** as of December 4, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -11,22 +11,22 @@ Every open software, data, cloud, security, QA and IT internship and entry-level
 
 Star this repo to keep it handy. 🚧 **Closed** means the employer took the job down; 📦 **Archived** means the job was posted more than 90 days ago and may be closed. Nothing is ever removed, so this list is a full record of every job that appeared.
 
-## Browse 71 internships and co-ops by category
+## Browse 64 internships and co-ops by category
 
-- 💻 [Software Engineering](#intern-software) (28)
-- 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (27)
+- 💻 [Software Engineering](#intern-software) (26)
+- 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (24)
 - 🔧 [Hardware & Embedded](#intern-hardware) (5)
 - 🛠️ [IT & Support](#intern-it-support) (3)
-- ☁️ [Cloud & DevOps](#intern-cloud-devops) (2)
 - 🔐 [Security](#intern-security) (2)
 - 🧪 [QA & Testing](#intern-qa) (2)
+- ☁️ [Cloud & DevOps](#intern-cloud-devops) (1)
 - 📱 [Product & Program](#intern-product) (1)
-- 🧩 [Other Tech](#intern-other) (1)
+- 🧩 [Other Tech](#intern-other) (0)
 
-## Browse 50 new grad and entry-level jobs by category
+## Browse 51 new grad and entry-level jobs by category
 
 - 💻 [Software Engineering](#newgrad-software) (18)
-- 🛠️ [IT & Support](#newgrad-it-support) (9)
+- 🛠️ [IT & Support](#newgrad-it-support) (10)
 - 🤖 [Data Science, AI & Machine Learning](#newgrad-data-ai) (8)
 - 🔐 [Security](#newgrad-security) (5)
 - ☁️ [Cloud & DevOps](#newgrad-cloud-devops) (4)
@@ -38,13 +38,13 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 ## Internships and co-ops
 
 <a name="intern-software"></a>
-### 💻 Software Engineering (28)
+### 💻 Software Engineering (26)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | [Tecsys Inc.](https://whoshiringtech.com/company/tecsys-inc/) | Intern - Developer | Montreal | 9d | [Apply](https://apply.workable.com/j/D61D5FB9AB) |
 | [Brave](https://whoshiringtech.com/company/brave/) | Software Development Intern - Waterloo University - Web3 Core | Canada | 11d | [Apply](https://job-boards.greenhouse.io/brave/jobs/8412532) |
-| [AON3D Careers](https://whoshiringtech.com/company/aon3d-careers/) | Software Developer Intern | Montreal | 14d | 🚧 Closed |
+| [AON3D Careers](https://whoshiringtech.com/company/aon3d-careers/) | Software Developer Intern | Montreal | 14d | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
 | [Workstream](https://whoshiringtech.com/company/workstream/) | Full Stack Engineer Intern | Vancouver | 15d | 🚧 Closed |
 | [Roblox](https://whoshiringtech.com/company/roblox/) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver | 16d | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | [Steel](https://whoshiringtech.com/company/steel/) | Software Engineer Intern \(Summer 2027\) | Toronto | 19d | [Apply](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c) |
@@ -63,7 +63,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Veeda AI](https://whoshiringtech.com/company/veeda-ai/) | Internship - Software Engineering | Toronto \(remote OK\) | 1mo | [Apply](https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb) |
 | [GeoSpectrum Technologies](https://whoshiringtech.com/company/geospectrum-technologies/) | Software Developer​ Co-op | Canada | 1mo | 🚧 Closed |
 | [Rivian and Volkswagen Group Technologies](https://whoshiringtech.com/company/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern - Vehicle Controls \(January - August 2027\) | Vancouver \(remote OK\) | 1mo | 🚧 Closed |
-| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Software Engineering Intern \(January 2027\) | Toronto | 1mo | [Apply](https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c) |
+| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Software Engineering Intern \(January 2027\) | Toronto | 1mo | 🚧 Closed |
 | [Tenstorrent University Jobs](https://whoshiringtech.com/company/tenstorrent-university-jobs/) | Systems Intern - Validation, Software, Design, Architecture & Packaging \(Canada\) | Toronto | 1mo | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007) |
 | [EQ Bank](https://whoshiringtech.com/company/eq-bank/) | Intern - Software Engineer, Winter 2027 | Toronto | 1mo | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) |
 | [Moment Energy](https://whoshiringtech.com/company/moment-energy/) | Software Engineering Co-op | Surrey | 1mo | 🚧 Closed |
@@ -80,15 +80,15 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Lyft](https://whoshiringtech.com/company/lyft/) | Software Engineer Intern, Backend \(Summer 2027 - Montreal\) | Montreal | 2mo | 🚧 Closed |
 | [Lyft](https://whoshiringtech.com/company/lyft/) | Software Engineer Intern, Fullstack \(Summer 2027 - Toronto\) | Toronto | 2mo | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
 | [Lyft](https://whoshiringtech.com/company/lyft/) | Software Engineer Intern, Backend \(Summer 2027 - Toronto\) | Toronto | 2mo | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002) |
-| [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Co-op Winter 2027 – Systems Engineering – 4-8-Months | Canada | 2mo | [Apply](https://jobs.smartrecruiters.com/gdmsi/744000149046839) |
-| [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Co-op Winter 2027 – Systems Engineering – 4-8-Months | Ottawa | 2mo | [Apply](https://jobs.smartrecruiters.com/gdmsi/744000149042859) |
+| [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Co-op Winter 2027 – Systems Engineering – 4-8-Months | Canada | 2mo | 🚧 Closed |
+| [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Co-op Winter 2027 – Systems Engineering – 4-8-Months | Ottawa | 2mo | 🚧 Closed |
 | [Rivian and Volkswagen Group Technologies](https://whoshiringtech.com/company/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern - Applications, Infotainment & Mobile \(January - August 2027\) | Toronto \(remote OK\) | 3mo | 📦 Archived |
 | [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Co-op Winter 2027 - Software Engineering - 8 Months | Ottawa | 3mo | 🚧 Closed |
 | [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Co-op Winter 2027 - Software Engineering - 4-8 months | Ottawa | 3mo | 📦 Archived |
 | [Stripe](https://whoshiringtech.com/company/stripe/) | Software Engineer, Intern \(Summer\) | Toronto | 3mo | 📦 Archived |
 
 <a name="intern-data-ai"></a>
-### 🤖 Data Science, AI & Machine Learning (27)
+### 🤖 Data Science, AI & Machine Learning (24)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [EUNA Solutions](https://whoshiringtech.com/company/euna-solutions/) | Associate AI-Enablement Developer - 8 mth Coop | Oakville | 15d | [Apply](https://euna.bamboohr.com/careers/822) |
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher - Embodied AI | Edmonton | 22d | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-3) |
 | [Angel Host](https://whoshiringtech.com/company/angel-host/) | AI Product Engineer Internship - Co-op / Work Placement | Montreal | 25d | [Apply](https://angelhost.bamboohr.com/careers/123) |
-| [NorthStar Earth & Space](https://whoshiringtech.com/company/northstar-earth-and-space/) | Stagiaire en recherche – IA et observation de la Terre / Research Intern – AI for Earth Observation \(Ei²\) | Montreal | 1mo | [Apply](https://northstarearthandspace.bamboohr.com/careers/117) |
+| [NorthStar Earth & Space](https://whoshiringtech.com/company/northstar-earth-and-space/) | Stagiaire en recherche – IA et observation de la Terre / Research Intern – AI for Earth Observation \(Ei²\) | Montreal | 1mo | 🚧 Closed |
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher- Computer Vision | Markham | 1mo | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-computer-vision-3) |
 | [Stripe](https://whoshiringtech.com/company/stripe/) | PhD Machine Learning Engineer, Intern | Toronto | 1mo | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
 | [Stripe](https://whoshiringtech.com/company/stripe/) | Master's Machine Learning Engineer, Intern | Toronto | 1mo | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
@@ -109,8 +109,8 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Capital de Recherche Tower](https://whoshiringtech.com/company/capital-de-recherche-tower/) | Stagiaire en machine learning / Machine Learning Intern | Montreal | 1mo | [Apply](https://www.tower-research.ca/postes-vacants/?gh_jid=8286965) |
 | [Tower Research Capital](https://whoshiringtech.com/company/tower-research-capital/) | Stagiaire en machine learning / Machine Learning Intern | Montreal | 1mo | [Apply](https://www.tower-research.com/open-positions/?gh_jid=7077280) |
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher- Audio, Speech & Acoustic AI | Markham | 1mo | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-audio-speech-acoustic-ai) |
-| [ProCogia](https://whoshiringtech.com/company/procogia/) | LLM Research Intern \(December 2026 to April 2027\) | Vancouver | 1mo | [Apply](https://procogia.com/about-us/careers/?gh_jid=5448685008) |
-| [ProCogia](https://whoshiringtech.com/company/procogia/) | AI Intern, Applied & Agentic AI \(December 2026 to April 2027\) | Vancouver | 1mo | [Apply](https://procogia.com/about-us/careers/?gh_jid=5448664008) |
+| [ProCogia](https://whoshiringtech.com/company/procogia/) | LLM Research Intern \(December 2026 to April 2027\) | Vancouver | 1mo | 🚧 Closed |
+| [ProCogia](https://whoshiringtech.com/company/procogia/) | AI Intern, Applied & Agentic AI \(December 2026 to April 2027\) | Vancouver | 1mo | 🚧 Closed |
 | [Tenstorrent University Jobs](https://whoshiringtech.com/company/tenstorrent-university-jobs/) | AI Software Intern \(Canada\) | Toronto | 1mo | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007) |
 | [Tenstorrent University Jobs](https://whoshiringtech.com/company/tenstorrent-university-jobs/) | AI Software Intern - Cloud, Infrastructure & Data Centre Deployment \(Canada\) | Toronto | 1mo | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007) |
 | [TobogganLabs](https://whoshiringtech.com/company/tobogganlabs/) | Stagiaire en science des données -- Data Science Intern | Montreal | 2mo | [Apply](https://job-boards.greenhouse.io/tobogganlabs/jobs/8012583003) |
@@ -148,15 +148,6 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [KRAFTON Montréal Studio](https://whoshiringtech.com/company/krafton-montreal-studio/) | Stagiaire en soutien technique TI / IT Support Intern | Montreal | 1mo | [Apply](https://job-boards.greenhouse.io/studiokraftonboard/jobs/8902681002) |
 | [Lyft](https://whoshiringtech.com/company/lyft/) | Business Systems Engineer Intern, Finance Technology \(Summer 2027\) | Toronto | 2mo | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
 
-<a name="intern-cloud-devops"></a>
-### ☁️ Cloud & DevOps (2)
-
-| Company | Role | Location | Posted | Apply |
-|---|---|---|---|---|
-| [Global Relay](https://whoshiringtech.com/company/global-relay/) | Co-op DevOps - Winter 2027 | Halifax | 1mo | 🚧 Closed |
-| [ProCogia](https://whoshiringtech.com/company/procogia/) | DevOps & Cloud Platform Intern \(December 2026 to April 2027\) | Vancouver | 1mo | [Apply](https://procogia.com/about-us/careers/?gh_jid=5448713008) |
-| [Astera Labs Early Career - North America 2027](https://whoshiringtech.com/company/astera-labs-early-career-north-america-2027/) | Platform Applications Engineer Intern/Co-op \(Tools & Validation Infrastructure\) | Vancouver | 2mo | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732319005) |
-
 <a name="intern-security"></a>
 ### 🔐 Security (2)
 
@@ -178,6 +169,15 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Critical Environment Technologies](https://whoshiringtech.com/company/critical-environment-technologies/) | Embedded Tester Co-op | Canada | 1mo | 🚧 Closed |
 | [Lyft](https://whoshiringtech.com/company/lyft/) | Software Engineer Intern, Test Automation \(Summer 2027\) | Montreal | 2mo | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767534002?gh_jid=8767534002) |
 
+<a name="intern-cloud-devops"></a>
+### ☁️ Cloud & DevOps (1)
+
+| Company | Role | Location | Posted | Apply |
+|---|---|---|---|---|
+| [Global Relay](https://whoshiringtech.com/company/global-relay/) | Co-op DevOps - Winter 2027 | Halifax | 1mo | 🚧 Closed |
+| [ProCogia](https://whoshiringtech.com/company/procogia/) | DevOps & Cloud Platform Intern \(December 2026 to April 2027\) | Vancouver | 1mo | 🚧 Closed |
+| [Astera Labs Early Career - North America 2027](https://whoshiringtech.com/company/astera-labs-early-career-north-america-2027/) | Platform Applications Engineer Intern/Co-op \(Tools & Validation Infrastructure\) | Vancouver | 2mo | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732319005) |
+
 <a name="intern-product"></a>
 ### 📱 Product & Program (1)
 
@@ -186,11 +186,11 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Kabam](https://whoshiringtech.com/company/kabam/) | Operations Product Manager Co-Op | Vancouver | 1mo | [Apply](https://jobs.lever.co/kabam/3c37f284-4ba4-4f74-93f7-d224b910e5c9) |
 
 <a name="intern-other"></a>
-### 🧩 Other Tech (1)
+### 🧩 Other Tech (0)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Critical Environment Technologies](https://whoshiringtech.com/company/critical-environment-technologies/) | Computer Science Co-Op | Canada | 1mo | [Apply](https://cetci.bamboohr.com/careers/92) |
+| [Critical Environment Technologies](https://whoshiringtech.com/company/critical-environment-technologies/) | Computer Science Co-Op | Canada | 1mo | 🚧 Closed |
 | [Waterworth](https://whoshiringtech.com/company/waterworth/) | Computer Science Co-op | Victoria | 1mo | 🚧 Closed |
 
 ## New grad and entry level
@@ -232,10 +232,11 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Konrad](https://whoshiringtech.com/company/konrad/) | Mobile Developer \(Entry Level\) | Toronto | 3mo | 🚧 Closed |
 
 <a name="newgrad-it-support"></a>
-### 🛠️ IT & Support (9)
+### 🛠️ IT & Support (10)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| [Lone Wolf Technologies](https://whoshiringtech.com/company/lone-wolf-technologies/) | IT Operations Associate | Cambridge | Today | [Apply](https://jobs.lever.co/lwolf/a99ffcbd-44cf-4392-be1b-e4ae3dd8cb46) |
 | [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Technical Support Technician | Toronto | 2d | [Apply](https://jobs.smartrecruiters.com/universityhealthnetwork/744000164873159) |
 | [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Service Desk Consultant - Spanish Bilingual Overnight | Remote \(Canada\) | 3d | [Apply](https://jobs.lever.co/lvs1/13e43621-d1f8-480e-bf12-47c880af3605) |
 | [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Service Desk Consultant - French | Remote \(Canada\) | 11d | [Apply](https://jobs.lever.co/lvs1/c2dbb0ec-526c-42f2-94b1-08e51c7785f8) |

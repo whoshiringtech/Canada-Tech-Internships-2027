@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**56 internships and co-ops** and **49 new grad and entry-level jobs** as of December 9, 2026.
+**55 internships and co-ops** and **46 new grad and entry-level jobs** as of December 10, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -11,27 +11,27 @@ Every open software, data, cloud, security, QA and IT internship and entry-level
 
 Star this repo to keep it handy. 🚧 **Closed** means the employer took the job down; 📦 **Archived** means the job was posted more than 90 days ago and may be closed. Nothing is ever removed, so this list is a full record of every job that appeared.
 
-## Browse 56 internships and co-ops by category
+## Browse 55 internships and co-ops by category
 
 - 💻 [Software Engineering](#intern-software) (24)
 - 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (21)
 - 🔧 [Hardware & Embedded](#intern-hardware) (5)
 - 🛠️ [IT & Support](#intern-it-support) (3)
-- 🧪 [QA & Testing](#intern-qa) (2)
 - 🔐 [Security](#intern-security) (1)
+- 🧪 [QA & Testing](#intern-qa) (1)
 - ☁️ [Cloud & DevOps](#intern-cloud-devops) (0)
 - 📱 [Product & Program](#intern-product) (0)
 - 🧩 [Other Tech](#intern-other) (0)
 
-## Browse 49 new grad and entry-level jobs by category
+## Browse 46 new grad and entry-level jobs by category
 
 - 💻 [Software Engineering](#newgrad-software) (19)
 - 🤖 [Data Science, AI & Machine Learning](#newgrad-data-ai) (8)
 - 🛠️ [IT & Support](#newgrad-it-support) (8)
-- 🔐 [Security](#newgrad-security) (6)
+- 🔐 [Security](#newgrad-security) (4)
 - ☁️ [Cloud & DevOps](#newgrad-cloud-devops) (3)
-- 📱 [Product & Program](#newgrad-product) (2)
 - 🧪 [QA & Testing](#newgrad-qa) (1)
+- 📱 [Product & Program](#newgrad-product) (1)
 - 🔧 [Hardware & Embedded](#newgrad-hardware) (1)
 - 🧩 [Other Tech](#newgrad-other) (1)
 
@@ -153,18 +153,6 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [KRAFTON Montréal Studio](https://whoshiringtech.com/company/krafton-montreal-studio/) | Stagiaire en soutien technique TI / IT Support Intern | Montreal | 1mo | [Apply](https://job-boards.greenhouse.io/studiokraftonboard/jobs/8902681002) |
 | [Lyft](https://whoshiringtech.com/company/lyft/) | Business Systems Engineer Intern, Finance Technology \(Summer 2027\) | Toronto | 2mo | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
 
-<a name="intern-qa"></a>
-### 🧪 QA & Testing (2)
-
-| Company | Role | Location | Posted | Apply |
-|---|---|---|---|---|
-| [Global Relay](https://whoshiringtech.com/company/global-relay/) | Co-op Software Development Engineer in Test \(SDET\) - Winter 2027 | Halifax | 1mo | 🚧 Closed |
-| [Global Relay](https://whoshiringtech.com/company/global-relay/) | Co-op Software Development Engineer in Test \(SDET\) - Winter 2027 | Vancouver | 1mo | 🚧 Closed |
-| [Fours](https://whoshiringtech.com/company/fours/) | QA Engineering Intern \(Contract\) | Vancouver | 1mo | 🚧 Closed |
-| [OpusClip](https://whoshiringtech.com/company/opusclip/) | Customer Experience Test Automation Intern | Burnaby | 1mo | [Apply](https://jobs.ashbyhq.com/opusclip/6906926b-eb37-4b68-ad17-5383fbda7818) |
-| [Critical Environment Technologies](https://whoshiringtech.com/company/critical-environment-technologies/) | Embedded Tester Co-op | Canada | 1mo | 🚧 Closed |
-| [Lyft](https://whoshiringtech.com/company/lyft/) | Software Engineer Intern, Test Automation \(Summer 2027\) | Montreal | 3mo | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767534002?gh_jid=8767534002) |
-
 <a name="intern-security"></a>
 ### 🔐 Security (1)
 
@@ -173,6 +161,18 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Magnet Forensics](https://whoshiringtech.com/company/magnet-forensics/) | Information Security Analyst Co-op \(Winter 2027\) | Ottawa \(remote OK\) | 1mo | 🚧 Closed |
 | [Tenstorrent University Jobs](https://whoshiringtech.com/company/tenstorrent-university-jobs/) | Hardware Intern - AI HW & SoC \(Canada\) | Toronto | 2mo | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007) |
 | [AlayaCare](https://whoshiringtech.com/company/alayacare/) | Intern, Security Analyst - Winter Semester 2027 | Montreal | 2mo | 🚧 Closed |
+
+<a name="intern-qa"></a>
+### 🧪 QA & Testing (1)
+
+| Company | Role | Location | Posted | Apply |
+|---|---|---|---|---|
+| [Global Relay](https://whoshiringtech.com/company/global-relay/) | Co-op Software Development Engineer in Test \(SDET\) - Winter 2027 | Halifax | 1mo | 🚧 Closed |
+| [Global Relay](https://whoshiringtech.com/company/global-relay/) | Co-op Software Development Engineer in Test \(SDET\) - Winter 2027 | Vancouver | 1mo | 🚧 Closed |
+| [Fours](https://whoshiringtech.com/company/fours/) | QA Engineering Intern \(Contract\) | Vancouver | 1mo | 🚧 Closed |
+| [OpusClip](https://whoshiringtech.com/company/opusclip/) | Customer Experience Test Automation Intern | Burnaby | 1mo | [Apply](https://jobs.ashbyhq.com/opusclip/6906926b-eb37-4b68-ad17-5383fbda7818) |
+| [Critical Environment Technologies](https://whoshiringtech.com/company/critical-environment-technologies/) | Embedded Tester Co-op | Canada | 1mo | 🚧 Closed |
+| [Lyft](https://whoshiringtech.com/company/lyft/) | Software Engineer Intern, Test Automation \(Summer 2027\) | Montreal | 3mo | 🚧 Closed |
 
 <a name="intern-cloud-devops"></a>
 ### ☁️ Cloud & DevOps (0)
@@ -280,14 +280,14 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Valsoft Corporation](https://whoshiringtech.com/company/valsoft-corporation/) | Représentant\(e\) du soutien technique / Technical Support Representative | Remote \(Canada\) | 2mo | [Apply](https://apply.workable.com/j/E09DC73DAE) |
 
 <a name="newgrad-security"></a>
-### 🔐 Security (6)
+### 🔐 Security (4)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | [ADGA Group Consultants Inc](https://whoshiringtech.com/company/adga-group-consultants-inc/) | Junior Intelligence Analyst – OSINT & Cyber Threat Intelligence \(CTI\) | Ottawa | 1d | [Apply](https://jobs.smartrecruiters.com/adgagroupconsultantsinc1/744000166262196) |
-| [ADGA Group Consultants Inc](https://whoshiringtech.com/company/adga-group-consultants-inc/) | Junior Intelligence Analyst – OSINT & Cyber Threat Intelligence \(CTI\) | Ottawa | 8d | [Apply](https://jobs.smartrecruiters.com/adgagroupconsultantsinc1/744000164889399) |
+| [ADGA Group Consultants Inc](https://whoshiringtech.com/company/adga-group-consultants-inc/) | Junior Intelligence Analyst – OSINT & Cyber Threat Intelligence \(CTI\) | Ottawa | 8d | 🚧 Closed |
 | [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | SOC Analyst, Junior | Calgary | 8d | [Apply](https://jobs.lever.co/lvs1/21b2970d-14ec-4d06-a902-49cef45675ed) |
-| [Carvana](https://whoshiringtech.com/company/carvana/) | Security Associate - 1st Shift | Canada | 17d | [Apply](https://www.carvana.com/careers/apply?gh_jid=8412620) |
+| [Carvana](https://whoshiringtech.com/company/carvana/) | Security Associate - 1st Shift | Canada | 17d | 🚧 Closed |
 | [Questrade](https://whoshiringtech.com/company/questrade/) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto | 18d | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
 | [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Future Opportunity - SOC Analyst, Junior | Calgary | 21d | [Apply](https://jobs.lever.co/lvs1/4eca2b89-12d9-4d88-a213-138281278b96) |
 
@@ -302,14 +302,6 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [DataVisor](https://whoshiringtech.com/company/datavisor/) | Infrastructure Engineer, Junior / New Grad \(Toronto\) | Toronto \(remote OK\) | 27d | [Apply](https://apply.workable.com/j/14ABD92A86) |
 | [PointClickCare](https://whoshiringtech.com/company/pointclickcare/) | Canada- Jr Software Engineer \(SRE\) | Mississauga \(remote OK\) | 3mo | 📦 Archived |
 
-<a name="newgrad-product"></a>
-### 📱 Product & Program (2)
-
-| Company | Role | Location | Posted | Apply |
-|---|---|---|---|---|
-| [Remarcable](https://whoshiringtech.com/company/remarcable/) | Associate Product Manager \(Accounting\) | Vancouver \(remote OK\) | 1mo | [Apply](https://jobs.ashbyhq.com/remarcable-inc/4fb17dbe-7c36-415a-beda-70c559af896d) |
-| [Hard Rock Digital](https://whoshiringtech.com/company/hard-rock-digital/) | Associate Product Manager / Associate Game Producer - Casino Games | Toronto \(remote OK\) | 2mo | [Apply](https://hardrockdigital.recruitee.com/o/associate-product-manager-associate-game-producer-casino-games) |
-
 <a name="newgrad-qa"></a>
 ### 🧪 QA & Testing (1)
 
@@ -317,6 +309,14 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 |---|---|---|---|---|
 | [Eurofins Canada Environment Testing](https://whoshiringtech.com/company/eurofins-canada-environment-testing/) | LIMS & IT Support Technician - Eurofins Environment Testing Canada, Inc. | Ottawa | 29d | 🚧 Closed |
 | [Veeva Systems](https://whoshiringtech.com/company/veeva-systems/) | Associate Software Engineer in Test | Toronto | 2mo | [Apply](https://jobs.lever.co/veeva/fecaef42-b5c1-4fb2-b819-058171174ed1) |
+
+<a name="newgrad-product"></a>
+### 📱 Product & Program (1)
+
+| Company | Role | Location | Posted | Apply |
+|---|---|---|---|---|
+| [Remarcable](https://whoshiringtech.com/company/remarcable/) | Associate Product Manager \(Accounting\) | Vancouver \(remote OK\) | 1mo | [Apply](https://jobs.ashbyhq.com/remarcable-inc/4fb17dbe-7c36-415a-beda-70c559af896d) |
+| [Hard Rock Digital](https://whoshiringtech.com/company/hard-rock-digital/) | Associate Product Manager / Associate Game Producer - Casino Games | Toronto \(remote OK\) | 2mo | 🚧 Closed |
 
 <a name="newgrad-hardware"></a>
 ### 🔧 Hardware & Embedded (1)

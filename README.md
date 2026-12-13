@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**51 internships and co-ops** and **42 new grad and entry-level jobs** as of December 12, 2026.
+**50 internships and co-ops** and **42 new grad and entry-level jobs** as of December 13, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -11,12 +11,12 @@ Every open software, data, cloud, security, QA and IT internship and entry-level
 
 Star this repo to keep it handy. 🚧 **Closed** means the employer took the job down; 📦 **Archived** means the job was posted more than 90 days ago and may be closed. Nothing is ever removed, so this list is a full record of every job that appeared.
 
-## Browse 51 internships and co-ops by category
+## Browse 50 internships and co-ops by category
 
 - 💻 [Software Engineering](#intern-software) (23)
 - 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (19)
 - 🔧 [Hardware & Embedded](#intern-hardware) (4)
-- 🛠️ [IT & Support](#intern-it-support) (3)
+- 🛠️ [IT & Support](#intern-it-support) (2)
 - 🔐 [Security](#intern-security) (1)
 - 🧪 [QA & Testing](#intern-qa) (1)
 - ☁️ [Cloud & DevOps](#intern-cloud-devops) (0)
@@ -148,11 +148,11 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Astera Labs Early Career - North America 2027](https://whoshiringtech.com/company/astera-labs-early-career-north-america-2027/) | Firmware Engineer Intern \(Ottawa\) | Ottawa | 2mo | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731406005) |
 
 <a name="intern-it-support"></a>
-### 🛠️ IT & Support (3)
+### 🛠️ IT & Support (2)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | IT Intern \(May 2027\) \(4 - 8 months\) | Toronto | 5d | [Apply](https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d) |
+| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | IT Intern \(May 2027\) \(4 - 8 months\) | Toronto | 5d | 🚧 Closed |
 | [Tenstorrent University Jobs](https://whoshiringtech.com/company/tenstorrent-university-jobs/) | IT Systems Administrator Co-Op | Toronto | 12d | 🚧 Closed |
 | [Elk Valley Resources](https://whoshiringtech.com/company/elk-valley-resources/) | May 2027 Desktop Support Co-op | Canada | 17d | [Apply](https://jobs.lever.co/evr/303e50c4-a186-4eeb-9a02-841b85972c01) |
 | [KRAFTON Montréal Studio](https://whoshiringtech.com/company/krafton-montreal-studio/) | Stagiaire en soutien technique TI / IT Support Intern | Montreal | 1mo | 🚧 Closed |

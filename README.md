@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**49 internships and co-ops** and **42 new grad and entry-level jobs** as of December 14, 2026.
+**49 internships and co-ops** and **42 new grad and entry-level jobs** as of December 15, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -25,10 +25,10 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 
 ## Browse 42 new grad and entry-level jobs by category
 
-- 💻 [Software Engineering](#newgrad-software) (15)
-- 🤖 [Data Science, AI & Machine Learning](#newgrad-data-ai) (8)
+- 💻 [Software Engineering](#newgrad-software) (14)
+- 🤖 [Data Science, AI & Machine Learning](#newgrad-data-ai) (7)
 - 🛠️ [IT & Support](#newgrad-it-support) (7)
-- ☁️ [Cloud & DevOps](#newgrad-cloud-devops) (4)
+- ☁️ [Cloud & DevOps](#newgrad-cloud-devops) (6)
 - 🔐 [Security](#newgrad-security) (4)
 - 🧪 [QA & Testing](#newgrad-qa) (1)
 - 📱 [Product & Program](#newgrad-product) (1)
@@ -42,15 +42,15 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [AlayaCare](https://whoshiringtech.com/company/alayacare/) | Intern - Fullstack Developer \(Python - Summer 2027\) | Montreal | 3d | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) |
-| [Asana](https://whoshiringtech.com/company/asana/) | Software Engineer Intern | Vancouver | 4d | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
-| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Systems Engineering Intern \(May 2027\) \(8-16 months\) | Toronto | 6d | 🚧 Closed |
-| [Tecsys Inc.](https://whoshiringtech.com/company/tecsys-inc/) | Intern - Developer | Montreal | 19d | 🚧 Closed |
-| [Brave](https://whoshiringtech.com/company/brave/) | Software Development Intern - Waterloo University - Web3 Core | Canada | 21d | [Apply](https://job-boards.greenhouse.io/brave/jobs/8412532) |
-| [AON3D Careers](https://whoshiringtech.com/company/aon3d-careers/) | Software Developer Intern | Montreal | 24d | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
-| [Workstream](https://whoshiringtech.com/company/workstream/) | Full Stack Engineer Intern | Vancouver | 25d | 🚧 Closed |
-| [Roblox](https://whoshiringtech.com/company/roblox/) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver | 26d | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
-| [Steel](https://whoshiringtech.com/company/steel/) | Software Engineer Intern \(Summer 2027\) | Toronto | 29d | [Apply](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c) |
+| [AlayaCare](https://whoshiringtech.com/company/alayacare/) | Intern - Fullstack Developer \(Python - Summer 2027\) | Montreal | 4d | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) |
+| [Asana](https://whoshiringtech.com/company/asana/) | Software Engineer Intern | Vancouver | 5d | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
+| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Systems Engineering Intern \(May 2027\) \(8-16 months\) | Toronto | 7d | 🚧 Closed |
+| [Tecsys Inc.](https://whoshiringtech.com/company/tecsys-inc/) | Intern - Developer | Montreal | 20d | 🚧 Closed |
+| [Brave](https://whoshiringtech.com/company/brave/) | Software Development Intern - Waterloo University - Web3 Core | Canada | 22d | [Apply](https://job-boards.greenhouse.io/brave/jobs/8412532) |
+| [AON3D Careers](https://whoshiringtech.com/company/aon3d-careers/) | Software Developer Intern | Montreal | 25d | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
+| [Workstream](https://whoshiringtech.com/company/workstream/) | Full Stack Engineer Intern | Vancouver | 26d | 🚧 Closed |
+| [Roblox](https://whoshiringtech.com/company/roblox/) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver | 27d | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
+| [Steel](https://whoshiringtech.com/company/steel/) | Software Engineer Intern \(Summer 2027\) | Toronto | 1mo | [Apply](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c) |
 | [Acumatica](https://whoshiringtech.com/company/acumatica/) | Intern Developer/ Stagiaire développeur | Montreal | 1mo | [Apply](https://jobs.smartrecruiters.com/acumatica/744000161353959) |
 | [SSI](https://whoshiringtech.com/company/ssi/) | Software Developer Co-op | Victoria \(remote OK\) | 1mo | [Apply](https://ssicorporate.bamboohr.com/careers/101) |
 | [Brave](https://whoshiringtech.com/company/brave/) | Software Engineering Intern - Waterloo University - Winter Session | Canada | 1mo | [Apply](https://job-boards.greenhouse.io/brave/jobs/8360001) |
@@ -66,7 +66,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Veeda AI](https://whoshiringtech.com/company/veeda-ai/) | Internship - Software Engineering | Toronto \(remote OK\) | 1mo | [Apply](https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb) |
 | [GeoSpectrum Technologies](https://whoshiringtech.com/company/geospectrum-technologies/) | Software Developer​ Co-op | Canada | 1mo | 🚧 Closed |
 | [Rivian and Volkswagen Group Technologies](https://whoshiringtech.com/company/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern - Vehicle Controls \(January - August 2027\) | Vancouver \(remote OK\) | 1mo | 🚧 Closed |
-| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Software Engineering Intern \(January 2027\) | Toronto | 1mo | 🚧 Closed |
+| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Software Engineering Intern \(January 2027\) | Toronto | 2mo | 🚧 Closed |
 | [Tenstorrent University Jobs](https://whoshiringtech.com/company/tenstorrent-university-jobs/) | Systems Intern - Validation, Software, Design, Architecture & Packaging \(Canada\) | Toronto | 2mo | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007) |
 | [EQ Bank](https://whoshiringtech.com/company/eq-bank/) | Intern - Software Engineer, Winter 2027 | Toronto | 2mo | [Apply](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) |
 | [Moment Energy](https://whoshiringtech.com/company/moment-energy/) | Software Engineering Co-op | Surrey | 2mo | 🚧 Closed |
@@ -95,15 +95,15 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Engineer - ML Infrastructure | Waterloo | 3d | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) |
-| [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Engineer - AI Evaluation | Waterloo | 3d | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) |
-| [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher - Embodied AI | Montreal | 7d | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) |
-| [Rivian and Volkswagen Group Technologies](https://whoshiringtech.com/company/rivian-and-volkswagen-group-technologies/) | Data Engineering Intern - AI & Analytics \(May - December 2027\) | Toronto \(remote OK\) | 11d | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083) |
-| [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher - Physical AI | Montreal | 11d | 🚧 Closed |
-| [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher - Machine Learning | Montreal | 11d | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-machine-learning-5) |
-| [Super](https://whoshiringtech.com/company/super/) | Data Engineering Intern | Toronto \(remote OK\) | 20d | 🚧 Closed |
-| [Georgian Partners Growth](https://whoshiringtech.com/company/georgian-partners-growth/) | Physical AI & Robotics Intern \(2027\) | Toronto \(remote OK\) | 25d | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
-| [EUNA Solutions](https://whoshiringtech.com/company/euna-solutions/) | Associate AI-Enablement Developer - 8 mth Coop | Oakville | 25d | 🚧 Closed |
+| [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Engineer - ML Infrastructure | Waterloo | 4d | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) |
+| [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Engineer - AI Evaluation | Waterloo | 4d | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) |
+| [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher - Embodied AI | Montreal | 8d | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) |
+| [Rivian and Volkswagen Group Technologies](https://whoshiringtech.com/company/rivian-and-volkswagen-group-technologies/) | Data Engineering Intern - AI & Analytics \(May - December 2027\) | Toronto \(remote OK\) | 12d | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083) |
+| [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher - Physical AI | Montreal | 12d | 🚧 Closed |
+| [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher - Machine Learning | Montreal | 12d | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-machine-learning-5) |
+| [Super](https://whoshiringtech.com/company/super/) | Data Engineering Intern | Toronto \(remote OK\) | 21d | 🚧 Closed |
+| [Georgian Partners Growth](https://whoshiringtech.com/company/georgian-partners-growth/) | Physical AI & Robotics Intern \(2027\) | Toronto \(remote OK\) | 26d | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) |
+| [EUNA Solutions](https://whoshiringtech.com/company/euna-solutions/) | Associate AI-Enablement Developer - 8 mth Coop | Oakville | 26d | 🚧 Closed |
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher - Embodied AI | Edmonton | 1mo | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-3) |
 | [Angel Host](https://whoshiringtech.com/company/angel-host/) | AI Product Engineer Internship - Co-op / Work Placement | Montreal | 1mo | [Apply](https://angelhost.bamboohr.com/careers/123) |
 | [Kensington](https://whoshiringtech.com/company/kensington/) | BI/Data Analyst Intern | Toronto | 1mo | 🚧 Closed |
@@ -141,7 +141,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | [Rivian and Volkswagen Group Technologies](https://whoshiringtech.com/company/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern - Embedded Platforms \(May - December 2027\) | Vancouver \(remote OK\) | 1mo | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1) |
-| [SiTime Corporation](https://whoshiringtech.com/company/sitime-corporation/) | Co-op ASIC Systems Engineer \| 1830 | Ottawa | 1mo | 🚧 Closed |
+| [SiTime Corporation](https://whoshiringtech.com/company/sitime-corporation/) | Co-op ASIC Systems Engineer \| 1830 | Ottawa | 2mo | 🚧 Closed |
 | [Astera Labs Early Career - North America 2027](https://whoshiringtech.com/company/astera-labs-early-career-north-america-2027/) | Firmware Engineer Intern Fall Co-op | Vancouver | 2mo | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739956005) |
 | [Astera Labs Early Career - North America 2027](https://whoshiringtech.com/company/astera-labs-early-career-north-america-2027/) | Firmware Engineer Intern Summer Co-op | Vancouver | 2mo | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739957005) |
 | [Astera Labs Early Career - North America 2027](https://whoshiringtech.com/company/astera-labs-early-career-north-america-2027/) | Firmware Engineer Intern Spring Co-Op | Vancouver | 2mo | 🚧 Closed |
@@ -152,9 +152,9 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | IT Intern \(May 2027\) \(4 - 8 months\) | Toronto | 6d | 🚧 Closed |
-| [Tenstorrent University Jobs](https://whoshiringtech.com/company/tenstorrent-university-jobs/) | IT Systems Administrator Co-Op | Toronto | 13d | 🚧 Closed |
-| [Elk Valley Resources](https://whoshiringtech.com/company/elk-valley-resources/) | May 2027 Desktop Support Co-op | Canada | 18d | [Apply](https://jobs.lever.co/evr/303e50c4-a186-4eeb-9a02-841b85972c01) |
+| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | IT Intern \(May 2027\) \(4 - 8 months\) | Toronto | 7d | 🚧 Closed |
+| [Tenstorrent University Jobs](https://whoshiringtech.com/company/tenstorrent-university-jobs/) | IT Systems Administrator Co-Op | Toronto | 14d | 🚧 Closed |
+| [Elk Valley Resources](https://whoshiringtech.com/company/elk-valley-resources/) | May 2027 Desktop Support Co-op | Canada | 19d | [Apply](https://jobs.lever.co/evr/303e50c4-a186-4eeb-9a02-841b85972c01) |
 | [KRAFTON Montréal Studio](https://whoshiringtech.com/company/krafton-montreal-studio/) | Stagiaire en soutien technique TI / IT Support Intern | Montreal | 1mo | 🚧 Closed |
 | [Lyft](https://whoshiringtech.com/company/lyft/) | Business Systems Engineer Intern, Finance Technology \(Summer 2027\) | Toronto | 2mo | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
 
@@ -206,16 +206,17 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 ## New grad and entry level
 
 <a name="newgrad-software"></a>
-### 💻 Software Engineering (15)
+### 💻 Software Engineering (14)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Affirm](https://whoshiringtech.com/company/affirm/) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | 7d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
-| [Affirm](https://whoshiringtech.com/company/affirm/) | Software Engineer I, Backend | Remote \(Canada\) | 10d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
-| [Affirm](https://whoshiringtech.com/company/affirm/) | Software Engineer I, Backend \(Streaming Infra\) | Remote \(Canada\) | 23d | 🚧 Closed |
-| [Affirm](https://whoshiringtech.com/company/affirm/) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | 24d | 🚧 Closed |
-| [Sony Pictures Imageworks](https://whoshiringtech.com/company/sony-pictures-imageworks/) | Associate Software Engineer | Vancouver | 27d | [Apply](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207482003) |
-| [AlayaCare](https://whoshiringtech.com/company/alayacare/) | Junior Fullstack Developer \(Python\) | Montreal | 28d | [Apply](https://alayacare.com/open-positions?gh_jid=8936280002) |
+| [Amplitude](https://whoshiringtech.com/company/amplitude/) | Software Engineer I, Session Replay - Product Engineering | Vancouver | 1d | [Apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc) |
+| [Affirm](https://whoshiringtech.com/company/affirm/) | Software Engineer I, Backend \(Edge Traffic\) | Remote \(Canada\) | 8d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
+| [Affirm](https://whoshiringtech.com/company/affirm/) | Software Engineer I, Backend | Remote \(Canada\) | 11d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
+| [Affirm](https://whoshiringtech.com/company/affirm/) | Software Engineer I, Backend \(Streaming Infra\) | Remote \(Canada\) | 24d | 🚧 Closed |
+| [Affirm](https://whoshiringtech.com/company/affirm/) | Software Engineer I, Fullstack \(Disputes Platform\) | Remote \(Canada\) | 25d | 🚧 Closed |
+| [Sony Pictures Imageworks](https://whoshiringtech.com/company/sony-pictures-imageworks/) | Associate Software Engineer | Vancouver | 28d | [Apply](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207482003) |
+| [AlayaCare](https://whoshiringtech.com/company/alayacare/) | Junior Fullstack Developer \(Python\) | Montreal | 29d | [Apply](https://alayacare.com/open-positions?gh_jid=8936280002) |
 | [Affirm](https://whoshiringtech.com/company/affirm/) | Software Engineer I, Backend \(Continuous Delivery\) | Remote \(Canada\) | 1mo | 🚧 Closed |
 | [iCapital](https://whoshiringtech.com/company/icapital/) | Actuarial Software Engineer II - Associate | Toronto | 1mo | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8936227002) |
 | [CSC Generation](https://whoshiringtech.com/company/csc-generation/) | Junior Software Engineer | Toronto \(remote OK\) | 1mo | 🚧 Closed |
@@ -236,19 +237,19 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [PolicyMe](https://whoshiringtech.com/company/policyme/) | Junior Software Engineer \(Remote\) | Remote \(Canada\) | 2mo | 🚧 Closed |
 | [Harbor](https://whoshiringtech.com/company/harbor/) | Junior Developer \(Finance Systems\) | Remote \(Canada\) | 2mo | [Apply](https://job-boards.greenhouse.io/harborglobal/jobs/5238900007) |
 | [Stripe](https://whoshiringtech.com/company/stripe/) | Software Engineer, Early Career — Immediate Start | Toronto | 2mo | [Apply](https://stripe.com/jobs/search?gh_jid=8212517) |
-| [Capital de Recherche Tower](https://whoshiringtech.com/company/capital-de-recherche-tower/) | Développeur de logiciels C++ nouvellement diplômé / New Grad C++ Software Developer | Montreal | 3mo | [Apply](https://www.tower-research.ca/postes-vacants/?gh_jid=8126668) |
-| [Tower Research Capital](https://whoshiringtech.com/company/tower-research-capital/) | Développeur de logiciels C++ nouvellement diplômé / New Grad C++ Software Developer | Montreal | 3mo | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8126667) |
+| [Capital de Recherche Tower](https://whoshiringtech.com/company/capital-de-recherche-tower/) | Développeur de logiciels C++ nouvellement diplômé / New Grad C++ Software Developer | Montreal | 3mo | 📦 Archived |
+| [Tower Research Capital](https://whoshiringtech.com/company/tower-research-capital/) | Développeur de logiciels C++ nouvellement diplômé / New Grad C++ Software Developer | Montreal | 3mo | 📦 Archived |
 | [DoorDash Canada](https://whoshiringtech.com/company/doordash-canada/) | Software Engineer, Entry-Level \(Graduation Date Winter 2026 - Spring/Summer 2027\) | Toronto | 3mo | 📦 Archived |
 | [mthree Recruiting Portal](https://whoshiringtech.com/company/mthree-recruiting-portal/) | Junior Java Developer | Halifax | 3mo | 📦 Archived |
 | [Stripe](https://whoshiringtech.com/company/stripe/) | Software Engineer, New Grad | Toronto | 3mo | 📦 Archived |
 | [Konrad](https://whoshiringtech.com/company/konrad/) | Mobile Developer \(Entry Level\) | Toronto | 3mo | 🚧 Closed |
 
 <a name="newgrad-data-ai"></a>
-### 🤖 Data Science, AI & Machine Learning (8)
+### 🤖 Data Science, AI & Machine Learning (7)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Remarcable](https://whoshiringtech.com/company/remarcable/) | Associate Analytics Engineer | Vancouver \(remote OK\) | 6d | [Apply](https://jobs.ashbyhq.com/remarcable-inc/c1429908-55c0-4e0b-849c-00424ed89aa3) |
+| [Remarcable](https://whoshiringtech.com/company/remarcable/) | Associate Analytics Engineer | Vancouver \(remote OK\) | 7d | [Apply](https://jobs.ashbyhq.com/remarcable-inc/c1429908-55c0-4e0b-849c-00424ed89aa3) |
 | [SirionLabs Pte Ltd](https://whoshiringtech.com/company/sirionlabs-pte-ltd/) | AI Agent Builder - Junior Engineer | Toronto | 1mo | [Apply](https://job-boards.anz.greenhouse.io/sirionlabspteltd/jobs/4009600201) |
 | [BIS Safety Software](https://whoshiringtech.com/company/bis-safety-software/) | Junior Data Analyst | Canada | 1mo | [Apply](https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b) |
 | [Valsoft Corporation](https://whoshiringtech.com/company/valsoft-corporation/) | Ingénieur.e IA I \| AI Engineer I | Canada | 1mo | [Apply](https://apply.workable.com/j/D0C585CAB5) |
@@ -256,44 +257,46 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Quora](https://whoshiringtech.com/company/quora/) | Machine Learning Engineer, New Grad - Quora \(Remote\) | Remote \(Canada\) | 2mo | 🚧 Closed |
 | [Quora](https://whoshiringtech.com/company/quora/) | Software Engineer New Grad, Machine Learning Platform - Quora \(Remote\) | Remote \(Canada\) | 2mo | [Apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
 | [Flexspring](https://whoshiringtech.com/company/flexspring/) | AI Model Training and Deployment Developer - New Grad Opportunity | Montreal \(remote OK\) | 2mo | [Apply](https://flexspring.bamboohr.com/careers/71) |
-| [Docebo](https://whoshiringtech.com/company/docebo/) | Data Engineer I | Toronto \(remote OK\) | 3mo | [Apply](https://jobs.ashbyhq.com/docebo/b9a3b29d-cf7f-4760-aa21-5795c0f32bb1) |
+| [Docebo](https://whoshiringtech.com/company/docebo/) | Data Engineer I | Toronto \(remote OK\) | 3mo | 📦 Archived |
 
 <a name="newgrad-it-support"></a>
 ### 🛠️ IT & Support (7)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Numeris](https://whoshiringtech.com/company/numeris/) | Service Desk Analyst | Toronto | 4d | [Apply](https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3) |
-| [bgcengineering](https://whoshiringtech.com/company/bgcengineering/) | Intermediate IT Specialist | Fredericton | 6d | [Apply](https://bgcengineering.bamboohr.com/careers/552) |
-| [Lone Wolf Technologies](https://whoshiringtech.com/company/lone-wolf-technologies/) | IT Operations Associate | Cambridge | 10d | [Apply](https://jobs.lever.co/lwolf/a99ffcbd-44cf-4392-be1b-e4ae3dd8cb46) |
-| [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Technical Support Technician | Toronto | 10d | [Apply](https://jobs.smartrecruiters.com/universityhealthnetwork/744000165308274) |
-| [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Technical Support Technician | Toronto | 12d | 🚧 Closed |
-| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Service Desk Consultant - Spanish Bilingual Overnight | Remote \(Canada\) | 13d | [Apply](https://jobs.lever.co/lvs1/13e43621-d1f8-480e-bf12-47c880af3605) |
-| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Service Desk Consultant - French | Remote \(Canada\) | 21d | 🚧 Closed |
-| [Tecsys Inc.](https://whoshiringtech.com/company/tecsys-inc/) | Technical Support Analyst | Montreal | 24d | 🚧 Closed |
-| [Bertelsmann](https://whoshiringtech.com/company/bertelsmann/) | IT Onsite Support Technician | Canada | 26d | 🚧 Closed |
-| [Global Relay](https://whoshiringtech.com/company/global-relay/) | Support Specialist, Technical Support - L1 | Vancouver | 27d | 🚧 Closed |
-| [Elk Valley Resources](https://whoshiringtech.com/company/elk-valley-resources/) | Technician, Desktop Support | Canada | 27d | 🚧 Closed |
-| [Amii](https://whoshiringtech.com/company/amii/) | Junior System Administrator | Edmonton | 27d | 🚧 Closed |
+| [Numeris](https://whoshiringtech.com/company/numeris/) | Service Desk Analyst | Toronto | 5d | [Apply](https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3) |
+| [bgcengineering](https://whoshiringtech.com/company/bgcengineering/) | Intermediate IT Specialist | Fredericton | 7d | [Apply](https://bgcengineering.bamboohr.com/careers/552) |
+| [Lone Wolf Technologies](https://whoshiringtech.com/company/lone-wolf-technologies/) | IT Operations Associate | Cambridge | 11d | [Apply](https://jobs.lever.co/lwolf/a99ffcbd-44cf-4392-be1b-e4ae3dd8cb46) |
+| [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Technical Support Technician | Toronto | 11d | [Apply](https://jobs.smartrecruiters.com/universityhealthnetwork/744000165308274) |
+| [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Technical Support Technician | Toronto | 13d | 🚧 Closed |
+| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Service Desk Consultant - Spanish Bilingual Overnight | Remote \(Canada\) | 14d | [Apply](https://jobs.lever.co/lvs1/13e43621-d1f8-480e-bf12-47c880af3605) |
+| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Service Desk Consultant - French | Remote \(Canada\) | 22d | 🚧 Closed |
+| [Tecsys Inc.](https://whoshiringtech.com/company/tecsys-inc/) | Technical Support Analyst | Montreal | 25d | 🚧 Closed |
+| [Bertelsmann](https://whoshiringtech.com/company/bertelsmann/) | IT Onsite Support Technician | Canada | 27d | 🚧 Closed |
+| [Global Relay](https://whoshiringtech.com/company/global-relay/) | Support Specialist, Technical Support - L1 | Vancouver | 28d | 🚧 Closed |
+| [Elk Valley Resources](https://whoshiringtech.com/company/elk-valley-resources/) | Technician, Desktop Support | Canada | 28d | 🚧 Closed |
+| [Amii](https://whoshiringtech.com/company/amii/) | Junior System Administrator | Edmonton | 28d | 🚧 Closed |
 | [Versapay](https://whoshiringtech.com/company/versapay/) | Technical Support Specialist | Remote \(Canada\) | 1mo | 🚧 Closed |
 | [Armstrong Fluid Technology](https://whoshiringtech.com/company/armstrong-fluid-technology/) | Technical Support Representative – RSEC Team \(Canada\) | Toronto | 1mo | [Apply](https://armstrongfluidtechnology.bamboohr.com/careers/1065) |
 | [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Digital Technician \(IT Service Desk Agent\) | Toronto | 1mo | 🚧 Closed |
 | [Relic Entertainment](https://whoshiringtech.com/company/relic-entertainment/) | Helpdesk Support Specialist \(fixed term – 12 months\) | Vancouver | 1mo | [Apply](https://relicentertainment.bamboohr.com/careers/43) |
 | [Workleap](https://whoshiringtech.com/company/workleap/) | IT Support Technician \(6-month Contract\) | Montreal | 1mo | 🚧 Closed |
-| [Ivalua](https://whoshiringtech.com/company/ivalua/) | Représentant Support Helpdesk | Montreal | 1mo | 🚧 Closed |
-| [Ivalua](https://whoshiringtech.com/company/ivalua/) | Helpdesk Support Representative | Montreal | 1mo | 🚧 Closed |
+| [Ivalua](https://whoshiringtech.com/company/ivalua/) | Représentant Support Helpdesk | Montreal | 2mo | 🚧 Closed |
+| [Ivalua](https://whoshiringtech.com/company/ivalua/) | Helpdesk Support Representative | Montreal | 2mo | 🚧 Closed |
 | [Jobs for Humanity](https://whoshiringtech.com/company/jobs-for-humanity/) | IT Specialist | Vancouver \(remote OK\) | 2mo | 🚧 Closed |
 | [Valsoft Corporation](https://whoshiringtech.com/company/valsoft-corporation/) | Représentant\(e\) du soutien technique / Technical Support Representative | Remote \(Canada\) | 2mo | 🚧 Closed |
 
 <a name="newgrad-cloud-devops"></a>
-### ☁️ Cloud & DevOps (4)
+### ☁️ Cloud & DevOps (6)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Dropbox](https://whoshiringtech.com/company/dropbox/) | Product Support Representative - DBX Agent Cloud | Remote \(Canada\) | 3d | [Apply](https://jobs.dropbox.com/listing/8430037?gh_jid=8430037) |
-| [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Junior Technical Infrastructure Analyst | Calgary | 13d | 🚧 Closed |
-| [Kaseya Careers](https://whoshiringtech.com/company/kaseya-careers/) | Site Reliability Engineer I | Toronto | 19d | [Apply](https://www.kaseya.com/careers/jobs/id/6261729004/?gh_jid=6261729004) |
-| [Sony Pictures Imageworks](https://whoshiringtech.com/company/sony-pictures-imageworks/) | Infrastructure - Développeur\(euse\) de logiciel/ Infrastructure - Associate Software Developer | Montreal | 27d | [Apply](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207497003) |
+| [Amplitude](https://whoshiringtech.com/company/amplitude/) | Software Engineer I, Session Replay - Infrastructure | Vancouver | 1d | [Apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) |
+| [Sopra Steria](https://whoshiringtech.com/company/sopra-steria/) | Spécialiste DevOps junior \(AWS / Terraform\) – secteur aéronautique | Montreal | 1d | [Apply](https://jobs.smartrecruiters.com/soprasteria1/744000166950466) |
+| [Dropbox](https://whoshiringtech.com/company/dropbox/) | Product Support Representative - Tigris Agent Cloud | Remote \(Canada\) | 4d | [Apply](https://jobs.dropbox.com/listing/8430037?gh_jid=8430037) |
+| [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Junior Technical Infrastructure Analyst | Calgary | 14d | 🚧 Closed |
+| [Kaseya Careers](https://whoshiringtech.com/company/kaseya-careers/) | Site Reliability Engineer I | Toronto | 20d | [Apply](https://www.kaseya.com/careers/jobs/id/6261729004/?gh_jid=6261729004) |
+| [Sony Pictures Imageworks](https://whoshiringtech.com/company/sony-pictures-imageworks/) | Infrastructure - Développeur\(euse\) de logiciel/ Infrastructure - Associate Software Developer | Montreal | 28d | [Apply](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207497003) |
 | [DataVisor](https://whoshiringtech.com/company/datavisor/) | Infrastructure Engineer, Junior / New Grad \(Toronto\) | Toronto \(remote OK\) | 1mo | [Apply](https://apply.workable.com/j/14ABD92A86) |
 | [PointClickCare](https://whoshiringtech.com/company/pointclickcare/) | Canada- Jr Software Engineer \(SRE\) | Mississauga \(remote OK\) | 3mo | 📦 Archived |
 
@@ -302,12 +305,12 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [ADGA Group Consultants Inc](https://whoshiringtech.com/company/adga-group-consultants-inc/) | Junior Intelligence Analyst – OSINT & Cyber Threat Intelligence \(CTI\) | Ottawa | 5d | [Apply](https://jobs.smartrecruiters.com/adgagroupconsultantsinc1/744000166262196) |
-| [ADGA Group Consultants Inc](https://whoshiringtech.com/company/adga-group-consultants-inc/) | Junior Intelligence Analyst – OSINT & Cyber Threat Intelligence \(CTI\) | Ottawa | 12d | 🚧 Closed |
-| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | SOC Analyst, Junior | Calgary | 12d | [Apply](https://jobs.lever.co/lvs1/21b2970d-14ec-4d06-a902-49cef45675ed) |
-| [Carvana](https://whoshiringtech.com/company/carvana/) | Security Associate - 1st Shift | Canada | 21d | 🚧 Closed |
-| [Questrade](https://whoshiringtech.com/company/questrade/) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto | 22d | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
-| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Future Opportunity - SOC Analyst, Junior | Calgary | 25d | [Apply](https://jobs.lever.co/lvs1/4eca2b89-12d9-4d88-a213-138281278b96) |
+| [ADGA Group Consultants Inc](https://whoshiringtech.com/company/adga-group-consultants-inc/) | Junior Intelligence Analyst – OSINT & Cyber Threat Intelligence \(CTI\) | Ottawa | 6d | [Apply](https://jobs.smartrecruiters.com/adgagroupconsultantsinc1/744000166262196) |
+| [ADGA Group Consultants Inc](https://whoshiringtech.com/company/adga-group-consultants-inc/) | Junior Intelligence Analyst – OSINT & Cyber Threat Intelligence \(CTI\) | Ottawa | 13d | 🚧 Closed |
+| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | SOC Analyst, Junior | Calgary | 13d | [Apply](https://jobs.lever.co/lvs1/21b2970d-14ec-4d06-a902-49cef45675ed) |
+| [Carvana](https://whoshiringtech.com/company/carvana/) | Security Associate - 1st Shift | Canada | 22d | 🚧 Closed |
+| [Questrade](https://whoshiringtech.com/company/questrade/) | Junior Cybersecurity Specialist, Incident Response \(Contract\) | Toronto | 23d | [Apply](https://job-boards.greenhouse.io/questrade/jobs/4504815009) |
+| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Future Opportunity - SOC Analyst, Junior | Calgary | 26d | [Apply](https://jobs.lever.co/lvs1/4eca2b89-12d9-4d88-a213-138281278b96) |
 
 <a name="newgrad-qa"></a>
 ### 🧪 QA & Testing (1)
@@ -330,14 +333,14 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Junior – Intermediate Embedded Software Developer | Calgary | 20d | [Apply](https://jobs.smartrecruiters.com/gdmsi/744000163460374) |
+| [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Junior – Intermediate Embedded Software Developer | Calgary | 21d | [Apply](https://jobs.smartrecruiters.com/gdmsi/744000163460374) |
 
 <a name="newgrad-other"></a>
 ### 🧩 Other Tech (1)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [ServiceRocket](https://whoshiringtech.com/company/servicerocket/) | Associate Technical Consultant | Toronto \(remote OK\) | 20d | [Apply](https://jobs.lever.co/servicerocket/2a00daa6-486e-4d14-8b90-5f78d5645fd8) |
+| [ServiceRocket](https://whoshiringtech.com/company/servicerocket/) | Associate Technical Consultant | Toronto \(remote OK\) | 21d | [Apply](https://jobs.lever.co/servicerocket/2a00daa6-486e-4d14-8b90-5f78d5645fd8) |
 
 ---
 

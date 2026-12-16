@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**35 internships and co-ops** and **31 new grad and entry-level jobs** as of December 16, 2026.
+**36 internships and co-ops** and **30 new grad and entry-level jobs** as of December 16, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -11,10 +11,10 @@ Every open software, data, cloud, security, QA and IT internship and entry-level
 
 Star this repo to keep it handy. 🚧 **Closed** means the employer took the job down; 📦 **Archived** means the job was posted more than 90 days ago and may be closed. Nothing is ever removed, so this list is a full record of every job that appeared.
 
-## Browse 35 internships and co-ops by category
+## Browse 36 internships and co-ops by category
 
 - 💻 [Software Engineering](#intern-software) (17)
-- 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (12)
+- 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (13)
 - 🔧 [Hardware & Embedded](#intern-hardware) (4)
 - 🧪 [QA & Testing](#intern-qa) (1)
 - 🛠️ [IT & Support](#intern-it-support) (1)
@@ -23,7 +23,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 - 📱 [Product & Program](#intern-product) (0)
 - 🧩 [Other Tech](#intern-other) (0)
 
-## Browse 31 new grad and entry-level jobs by category
+## Browse 30 new grad and entry-level jobs by category
 
 - 💻 [Software Engineering](#newgrad-software) (8)
 - 🛠️ [IT & Support](#newgrad-it-support) (7)
@@ -32,7 +32,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 - 🔐 [Security](#newgrad-security) (2)
 - 🧪 [QA & Testing](#newgrad-qa) (1)
 - 📱 [Product & Program](#newgrad-product) (1)
-- 🔧 [Hardware & Embedded](#newgrad-hardware) (1)
+- 🔧 [Hardware & Embedded](#newgrad-hardware) (0)
 - 🧩 [Other Tech](#newgrad-other) (1)
 
 ## Internships and co-ops
@@ -92,10 +92,11 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Stripe](https://whoshiringtech.com/company/stripe/) | Software Engineer, Intern \(Summer\) | Toronto | 3mo | 📦 Archived |
 
 <a name="intern-data-ai"></a>
-### 🤖 Data Science, AI & Machine Learning (12)
+### 🤖 Data Science, AI & Machine Learning (13)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| [Superhuman](https://whoshiringtech.com/company/superhuman/) | Machine Learning Research Intern | Toronto \(remote OK\) | Today | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81) |
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Engineer - ML Infrastructure | Waterloo | 5d | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) |
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Engineer - AI Evaluation | Waterloo | 5d | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) |
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher - Embodied AI | Montreal | 9d | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) |
@@ -277,13 +278,13 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| [Quora](https://whoshiringtech.com/company/quora/) | Software Engineer New Grad, Machine Learning Platform - Quora \(Remote\) | Remote \(Canada\) | Today | [Apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
 | [Remarcable](https://whoshiringtech.com/company/remarcable/) | Associate Analytics Engineer | Vancouver \(remote OK\) | 8d | [Apply](https://jobs.ashbyhq.com/remarcable-inc/c1429908-55c0-4e0b-849c-00424ed89aa3) |
 | [SirionLabs Pte Ltd](https://whoshiringtech.com/company/sirionlabs-pte-ltd/) | AI Agent Builder - Junior Engineer | Toronto | 1mo | 🚧 Closed |
 | [BIS Safety Software](https://whoshiringtech.com/company/bis-safety-software/) | Junior Data Analyst | Canada | 1mo | [Apply](https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b) |
 | [Valsoft Corporation](https://whoshiringtech.com/company/valsoft-corporation/) | Ingénieur.e IA I \| AI Engineer I | Canada | 1mo | [Apply](https://apply.workable.com/j/D0C585CAB5) |
 | [Konrad](https://whoshiringtech.com/company/konrad/) | Associate Data Analyst | Toronto | 1mo | 🚧 Closed |
 | [Quora](https://whoshiringtech.com/company/quora/) | Machine Learning Engineer, New Grad - Quora \(Remote\) | Remote \(Canada\) | 2mo | 🚧 Closed |
-| [Quora](https://whoshiringtech.com/company/quora/) | Software Engineer New Grad, Machine Learning Platform - Quora \(Remote\) | Remote \(Canada\) | 2mo | [Apply](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) |
 | [Flexspring](https://whoshiringtech.com/company/flexspring/) | AI Model Training and Deployment Developer - New Grad Opportunity | Montreal \(remote OK\) | 2mo | [Apply](https://flexspring.bamboohr.com/careers/71) |
 | [Docebo](https://whoshiringtech.com/company/docebo/) | Data Engineer I | Toronto \(remote OK\) | 3mo | 📦 Archived |
 
@@ -331,11 +332,11 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Hard Rock Digital](https://whoshiringtech.com/company/hard-rock-digital/) | Associate Product Manager / Associate Game Producer - Casino Games | Toronto \(remote OK\) | 2mo | 🚧 Closed |
 
 <a name="newgrad-hardware"></a>
-### 🔧 Hardware & Embedded (1)
+### 🔧 Hardware & Embedded (0)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Junior – Intermediate Embedded Software Developer | Calgary | 22d | [Apply](https://jobs.smartrecruiters.com/gdmsi/744000163460374) |
+| [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Junior – Intermediate Embedded Software Developer | Calgary | 22d | 🚧 Closed |
 
 <a name="newgrad-other"></a>
 ### 🧩 Other Tech (1)

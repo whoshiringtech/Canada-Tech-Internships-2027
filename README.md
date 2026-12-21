@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**33 internships and co-ops** and **29 new grad and entry-level jobs** as of December 21, 2026.
+**33 internships and co-ops** and **30 new grad and entry-level jobs** as of December 21, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -23,12 +23,12 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 - 📱 [Product & Program](#intern-product) (0)
 - 🧩 [Other Tech](#intern-other) (0)
 
-## Browse 29 new grad and entry-level jobs by category
+## Browse 30 new grad and entry-level jobs by category
 
 - 🛠️ [IT & Support](#newgrad-it-support) (8)
 - 💻 [Software Engineering](#newgrad-software) (7)
 - 🤖 [Data Science, AI & Machine Learning](#newgrad-data-ai) (5)
-- ☁️ [Cloud & DevOps](#newgrad-cloud-devops) (4)
+- ☁️ [Cloud & DevOps](#newgrad-cloud-devops) (5)
 - 🔐 [Security](#newgrad-security) (2)
 - 🧪 [QA & Testing](#newgrad-qa) (1)
 - 📱 [Product & Program](#newgrad-product) (1)
@@ -291,10 +291,11 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Docebo](https://whoshiringtech.com/company/docebo/) | Data Engineer I | Toronto \(remote OK\) | 3mo | 📦 Archived |
 
 <a name="newgrad-cloud-devops"></a>
-### ☁️ Cloud & DevOps (4)
+### ☁️ Cloud & DevOps (5)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| [DRW](https://whoshiringtech.com/company/drw/) | Junior Infrastructure Support Technician | Montreal | Today | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8506824) |
 | [Agentis Capital Advisors](https://whoshiringtech.com/company/agentis-capital-advisors/) | Investment Banking Associate - Infrastructure M&A Advisory | Toronto | 5d | [Apply](https://jobs.ashbyhq.com/Agentis-Capital-Advisors/9448015f-0872-4ee1-bbf0-9cc535a2aada) |
 | [Amplitude](https://whoshiringtech.com/company/amplitude/) | Software Engineer I, Session Replay - Infrastructure | Vancouver | 7d | [Apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f) |
 | [Sopra Steria](https://whoshiringtech.com/company/sopra-steria/) | Spécialiste DevOps junior \(AWS / Terraform\) – secteur aéronautique | Montreal | 7d | [Apply](https://jobs.smartrecruiters.com/soprasteria1/744000166950466) |

@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**31 internships and co-ops** and **32 new grad and entry-level jobs** as of December 23, 2026.
+**32 internships and co-ops** and **32 new grad and entry-level jobs** as of December 23, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -11,9 +11,9 @@ Every open software, data, cloud, security, QA and IT internship and entry-level
 
 Star this repo to keep it handy. 🚧 **Closed** means the employer took the job down; 📦 **Archived** means the job was posted more than 90 days ago and may be closed. Nothing is ever removed, so this list is a full record of every job that appeared.
 
-## Browse 31 internships and co-ops by category
+## Browse 32 internships and co-ops by category
 
-- 💻 [Software Engineering](#intern-software) (13)
+- 💻 [Software Engineering](#intern-software) (14)
 - 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (12)
 - 🔧 [Hardware & Embedded](#intern-hardware) (4)
 - 🧪 [QA & Testing](#intern-qa) (1)
@@ -38,7 +38,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 ## Internships and co-ops
 
 <a name="intern-software"></a>
-### 💻 Software Engineering (13)
+### 💻 Software Engineering (14)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
@@ -46,6 +46,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Acumatica](https://whoshiringtech.com/company/acumatica/) | Intern Developer/ Stagiaire développeur | Montreal | 8d | 🚧 Closed |
 | [AlayaCare](https://whoshiringtech.com/company/alayacare/) | Intern - Fullstack Developer \(Python - Summer 2027\) | Montreal | 12d | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) |
 | [Asana](https://whoshiringtech.com/company/asana/) | Software Engineer Intern | Vancouver | 13d | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
+| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Flight Software Engineering Intern \(May 2027\) \(4 months\) | Toronto | 14d | [Apply](https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803) |
 | [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Systems Engineering Intern \(May 2027\) \(8-16 months\) | Toronto | 15d | 🚧 Closed |
 | [Tecsys Inc.](https://whoshiringtech.com/company/tecsys-inc/) | Intern - Developer | Montreal | 28d | 🚧 Closed |
 | [Brave](https://whoshiringtech.com/company/brave/) | Software Development Intern - Waterloo University - Web3 Core | Canada | 1mo | [Apply](https://job-boards.greenhouse.io/brave/jobs/8412532) |

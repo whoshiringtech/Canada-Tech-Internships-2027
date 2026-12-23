@@ -20,8 +20,30 @@ const TOKEN = process.env.GITHUB_TOKEN;
 const STATE = "state.json";
 const REPLIES = "replies.json";
 
+// GitHub sometimes answers 5xx or 429 for a minute or two. Try again before giving up, so a
+// short GitHub outage doesn't fail the whole run. Waits 10 s, 30 s, then 60 s.
+// POST is never retried: if GitHub saved the first one, a retry would post a comment twice.
+const RETRY_WAITS = [10, 30, 60];
+export async function fetchWithRetry(url, opts = {}, waits = RETRY_WAITS) {
+  for (let attempt = 0; ; attempt++) {
+    let res, err;
+    try {
+      res = await fetch(url, opts);
+    } catch (e) {
+      err = e; // network error: no answer at all
+    }
+    const retryable = (opts.method || "GET") !== "POST" && (err || res.status >= 500 || res.status === 429);
+    if (!retryable || attempt >= waits.length) {
+      if (err) throw err;
+      return res;
+    }
+    console.log(`${opts.method || "GET"} ${url}: ${err ? err.message : res.status}, trying again in ${waits[attempt]} s`);
+    await new Promise((r) => setTimeout(r, waits[attempt] * 1000));
+  }
+}
+
 async function gh(path, opts = {}) {
-  const res = await fetch(`https://api.github.com/repos/${REPO}${path}`, {
+  const res = await fetchWithRetry(`https://api.github.com/repos/${REPO}${path}`, {
     ...opts,
     headers: {
       Authorization: `Bearer ${TOKEN}`,

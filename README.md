@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**33 internships and co-ops** and **31 new grad and entry-level jobs** as of December 24, 2026.
+**30 internships and co-ops** and **30 new grad and entry-level jobs** as of December 24, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -11,11 +11,11 @@ Every open software, data, cloud, security, QA and IT internship and entry-level
 
 Star this repo to keep it handy. 🚧 **Closed** means the employer took the job down; 📦 **Archived** means the job was posted more than 90 days ago and may be closed. Nothing is ever removed, so this list is a full record of every job that appeared.
 
-## Browse 33 internships and co-ops by category
+## Browse 30 internships and co-ops by category
 
-- 💻 [Software Engineering](#intern-software) (15)
+- 💻 [Software Engineering](#intern-software) (13)
 - 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (12)
-- 🔧 [Hardware & Embedded](#intern-hardware) (4)
+- 🔧 [Hardware & Embedded](#intern-hardware) (3)
 - 🧪 [QA & Testing](#intern-qa) (1)
 - 🛠️ [IT & Support](#intern-it-support) (1)
 - ☁️ [Cloud & DevOps](#intern-cloud-devops) (0)
@@ -23,11 +23,11 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 - 📱 [Product & Program](#intern-product) (0)
 - 🧩 [Other Tech](#intern-other) (0)
 
-## Browse 31 new grad and entry-level jobs by category
+## Browse 30 new grad and entry-level jobs by category
 
 - 💻 [Software Engineering](#newgrad-software) (8)
 - 🛠️ [IT & Support](#newgrad-it-support) (8)
-- 🤖 [Data Science, AI & Machine Learning](#newgrad-data-ai) (5)
+- 🤖 [Data Science, AI & Machine Learning](#newgrad-data-ai) (4)
 - ☁️ [Cloud & DevOps](#newgrad-cloud-devops) (4)
 - 🔐 [Security](#newgrad-security) (3)
 - 🧪 [QA & Testing](#newgrad-qa) (1)
@@ -38,7 +38,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 ## Internships and co-ops
 
 <a name="intern-software"></a>
-### 💻 Software Engineering (15)
+### 💻 Software Engineering (13)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
@@ -47,7 +47,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Acumatica](https://whoshiringtech.com/company/acumatica/) | Intern Developer/ Stagiaire développeur | Montreal | 9d | 🚧 Closed |
 | [AlayaCare](https://whoshiringtech.com/company/alayacare/) | Intern - Fullstack Developer \(Python - Summer 2027\) | Montreal | 13d | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) |
 | [Asana](https://whoshiringtech.com/company/asana/) | Software Engineer Intern | Vancouver | 14d | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
-| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Flight Software Engineering Intern \(May 2027\) \(4 months\) | Toronto | 15d | [Apply](https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803) |
+| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Flight Software Engineering Intern \(May 2027\) \(4 months\) | Toronto | 15d | 🚧 Closed |
 | [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Systems Engineering Intern \(May 2027\) \(8-16 months\) | Toronto | 16d | 🚧 Closed |
 | [Tecsys Inc.](https://whoshiringtech.com/company/tecsys-inc/) | Intern - Developer | Montreal | 29d | 🚧 Closed |
 | [Brave](https://whoshiringtech.com/company/brave/) | Software Development Intern - Waterloo University - Web3 Core | Canada | 1mo | [Apply](https://job-boards.greenhouse.io/brave/jobs/8412532) |
@@ -76,7 +76,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Moment Energy](https://whoshiringtech.com/company/moment-energy/) | Software Engineering Co-op | Surrey | 2mo | 🚧 Closed |
 | [The Semios Group](https://whoshiringtech.com/company/the-semios-group/) | Software Developer Co-op | Vancouver | 2mo | 🚧 Closed |
 | [Pinterest](https://whoshiringtech.com/company/pinterest/) | Software Engineering Intern 2027 \(Toronto\) | Toronto | 2mo | 🚧 Closed |
-| [Birdseye Security Solutions](https://whoshiringtech.com/company/birdseye-security-solutions/) | Software Development Intern \(Part-Time\) | Mississauga | 3mo | [Apply](https://birdseyeaccount.bamboohr.com/careers/286) |
+| [Birdseye Security Solutions](https://whoshiringtech.com/company/birdseye-security-solutions/) | Software Development Intern \(Part-Time\) | Mississauga | 3mo | 🚧 Closed |
 | [General Dynamics Mission Systems -](https://whoshiringtech.com/company/general-dynamics-mission-systems/) | Co-op Winter 2027 - Software Engineering - 4-8 months | Canada | 3mo | 🚧 Closed |
 | [Magnet Forensics](https://whoshiringtech.com/company/magnet-forensics/) | Software Developer Co-op \(Winter 2027\) | Ottawa | 3mo | 🚧 Closed |
 | [Capital de Recherche Tower](https://whoshiringtech.com/company/capital-de-recherche-tower/) | Stagiaire en développement de logiciels \(été 2027\) / Software Developer Intern \(Summer 2027\) | Montreal | 3mo | 📦 Archived |
@@ -140,11 +140,11 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Co-op Researcher – Agentic AI | Markham | 3mo | 📦 Archived |
 
 <a name="intern-hardware"></a>
-### 🔧 Hardware & Embedded (4)
+### 🔧 Hardware & Embedded (3)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Embedded Software Engineering Intern \(May 2027\) \(4 - 12 months\) | Toronto | 2d | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7) |
+| [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Embedded Software Engineering Intern \(May 2027\) \(4 - 12 months\) | Toronto | 2d | 🚧 Closed |
 | [Rivian and Volkswagen Group Technologies](https://whoshiringtech.com/company/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern - Embedded Platforms \(May - December 2027\) | Vancouver \(remote OK\) | 2mo | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1) |
 | [SiTime Corporation](https://whoshiringtech.com/company/sitime-corporation/) | Co-op ASIC Systems Engineer \| 1830 | Ottawa | 2mo | 🚧 Closed |
 | [Astera Labs Early Career - North America 2027](https://whoshiringtech.com/company/astera-labs-early-career-north-america-2027/) | Firmware Engineer Intern Fall Co-op | Vancouver | 2mo | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739956005) |
@@ -281,7 +281,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Valsoft Corporation](https://whoshiringtech.com/company/valsoft-corporation/) | Représentant\(e\) du soutien technique / Technical Support Representative | Remote \(Canada\) | 2mo | 🚧 Closed |
 
 <a name="newgrad-data-ai"></a>
-### 🤖 Data Science, AI & Machine Learning (5)
+### 🤖 Data Science, AI & Machine Learning (4)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
@@ -292,7 +292,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Valsoft Corporation](https://whoshiringtech.com/company/valsoft-corporation/) | Ingénieur.e IA I \| AI Engineer I | Canada | 1mo | [Apply](https://apply.workable.com/j/D0C585CAB5) |
 | [Konrad](https://whoshiringtech.com/company/konrad/) | Associate Data Analyst | Toronto | 2mo | 🚧 Closed |
 | [Quora](https://whoshiringtech.com/company/quora/) | Machine Learning Engineer, New Grad - Quora \(Remote\) | Remote \(Canada\) | 2mo | 🚧 Closed |
-| [Flexspring](https://whoshiringtech.com/company/flexspring/) | AI Model Training and Deployment Developer - New Grad Opportunity | Montreal \(remote OK\) | 3mo | [Apply](https://flexspring.bamboohr.com/careers/71) |
+| [Flexspring](https://whoshiringtech.com/company/flexspring/) | AI Model Training and Deployment Developer - New Grad Opportunity | Montreal \(remote OK\) | 3mo | 🚧 Closed |
 | [Docebo](https://whoshiringtech.com/company/docebo/) | Data Engineer I | Toronto \(remote OK\) | 3mo | 📦 Archived |
 
 <a name="newgrad-cloud-devops"></a>

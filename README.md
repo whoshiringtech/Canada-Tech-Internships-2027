@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**30 internships and co-ops** and **28 new grad and entry-level jobs** as of December 25, 2026.
+**30 internships and co-ops** and **26 new grad and entry-level jobs** as of December 25, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -23,10 +23,10 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 - 📱 [Product & Program](#intern-product) (0)
 - 🧩 [Other Tech](#intern-other) (0)
 
-## Browse 28 new grad and entry-level jobs by category
+## Browse 26 new grad and entry-level jobs by category
 
-- 🛠️ [IT & Support](#newgrad-it-support) (8)
 - 💻 [Software Engineering](#newgrad-software) (6)
+- 🛠️ [IT & Support](#newgrad-it-support) (6)
 - 🤖 [Data Science, AI & Machine Learning](#newgrad-data-ai) (4)
 - ☁️ [Cloud & DevOps](#newgrad-cloud-devops) (4)
 - 🔐 [Security](#newgrad-security) (3)
@@ -210,36 +210,6 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 
 ## New grad and entry level
 
-<a name="newgrad-it-support"></a>
-### 🛠️ IT & Support (8)
-
-| Company | Role | Location | Posted | Apply |
-|---|---|---|---|---|
-| [Solink](https://whoshiringtech.com/company/solink/) | Technical Support Representative | Ottawa \(remote OK\) | 3d | [Apply](https://jobs.ashbyhq.com/solink/71d5d4c4-407c-4a07-b2be-0f83b7d7f92a) |
-| [Benevity](https://whoshiringtech.com/company/benevity/) | Technical Support Specialist - Reporting | Toronto \(remote OK\) | 7d | [Apply](https://jobs.ashbyhq.com/benevity/c2f46d50-bf0f-4f6f-841f-7ff6d5845d97) |
-| [Benevity](https://whoshiringtech.com/company/benevity/) | Technical Support Specialist - Reporting | Vancouver \(remote OK\) | 7d | [Apply](https://jobs.ashbyhq.com/benevity/29809dfd-a23f-44ec-be16-10c8c7e2eacd) |
-| [Numeris](https://whoshiringtech.com/company/numeris/) | Service Desk Analyst | Toronto | 15d | [Apply](https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3) |
-| [bgcengineering](https://whoshiringtech.com/company/bgcengineering/) | Intermediate IT Specialist | Fredericton | 17d | [Apply](https://bgcengineering.bamboohr.com/careers/552) |
-| [Lone Wolf Technologies](https://whoshiringtech.com/company/lone-wolf-technologies/) | IT Operations Associate | Cambridge | 21d | [Apply](https://jobs.lever.co/lwolf/a99ffcbd-44cf-4392-be1b-e4ae3dd8cb46) |
-| [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Technical Support Technician | Toronto | 21d | 🚧 Closed |
-| [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Technical Support Technician | Toronto | 23d | 🚧 Closed |
-| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Service Desk Consultant - Spanish Bilingual Overnight | Remote \(Canada\) | 24d | 🚧 Closed |
-| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Service Desk Consultant - French | Remote \(Canada\) | 1mo | 🚧 Closed |
-| [Tecsys Inc.](https://whoshiringtech.com/company/tecsys-inc/) | Technical Support Analyst | Montreal | 1mo | 🚧 Closed |
-| [Bertelsmann](https://whoshiringtech.com/company/bertelsmann/) | IT Onsite Support Technician | Canada | 1mo | 🚧 Closed |
-| [Global Relay](https://whoshiringtech.com/company/global-relay/) | Support Specialist, Technical Support - L1 | Vancouver | 1mo | 🚧 Closed |
-| [Elk Valley Resources](https://whoshiringtech.com/company/elk-valley-resources/) | Technician, Desktop Support | Canada | 1mo | 🚧 Closed |
-| [Amii](https://whoshiringtech.com/company/amii/) | Junior System Administrator | Edmonton | 1mo | 🚧 Closed |
-| [Versapay](https://whoshiringtech.com/company/versapay/) | Technical Support Specialist | Remote \(Canada\) | 1mo | 🚧 Closed |
-| [Armstrong Fluid Technology](https://whoshiringtech.com/company/armstrong-fluid-technology/) | Technical Support Representative – RSEC Team \(Canada\) | Toronto | 1mo | [Apply](https://armstrongfluidtechnology.bamboohr.com/careers/1065) |
-| [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Digital Technician \(IT Service Desk Agent\) | Toronto | 1mo | 🚧 Closed |
-| [Relic Entertainment](https://whoshiringtech.com/company/relic-entertainment/) | Helpdesk Support Specialist \(fixed term – 12 months\) | Vancouver | 1mo | [Apply](https://relicentertainment.bamboohr.com/careers/43) |
-| [Workleap](https://whoshiringtech.com/company/workleap/) | IT Support Technician \(6-month Contract\) | Montreal | 2mo | 🚧 Closed |
-| [Ivalua](https://whoshiringtech.com/company/ivalua/) | Représentant Support Helpdesk | Montreal | 2mo | 🚧 Closed |
-| [Ivalua](https://whoshiringtech.com/company/ivalua/) | Helpdesk Support Representative | Montreal | 2mo | 🚧 Closed |
-| [Jobs for Humanity](https://whoshiringtech.com/company/jobs-for-humanity/) | IT Specialist | Vancouver \(remote OK\) | 2mo | 🚧 Closed |
-| [Valsoft Corporation](https://whoshiringtech.com/company/valsoft-corporation/) | Représentant\(e\) du soutien technique / Technical Support Representative | Remote \(Canada\) | 2mo | 🚧 Closed |
-
 <a name="newgrad-software"></a>
 ### 💻 Software Engineering (6)
 
@@ -279,6 +249,36 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [mthree Recruiting Portal](https://whoshiringtech.com/company/mthree-recruiting-portal/) | Junior Java Developer | Halifax | 3mo | 📦 Archived |
 | [Stripe](https://whoshiringtech.com/company/stripe/) | Software Engineer, New Grad | Toronto | 3mo | 📦 Archived |
 | [Konrad](https://whoshiringtech.com/company/konrad/) | Mobile Developer \(Entry Level\) | Toronto | 4mo | 🚧 Closed |
+
+<a name="newgrad-it-support"></a>
+### 🛠️ IT & Support (6)
+
+| Company | Role | Location | Posted | Apply |
+|---|---|---|---|---|
+| [Solink](https://whoshiringtech.com/company/solink/) | Technical Support Representative | Ottawa \(remote OK\) | 3d | [Apply](https://jobs.ashbyhq.com/solink/71d5d4c4-407c-4a07-b2be-0f83b7d7f92a) |
+| [Benevity](https://whoshiringtech.com/company/benevity/) | Technical Support Specialist - Reporting | Toronto \(remote OK\) | 7d | 🚧 Closed |
+| [Benevity](https://whoshiringtech.com/company/benevity/) | Technical Support Specialist - Reporting | Vancouver \(remote OK\) | 7d | 🚧 Closed |
+| [Numeris](https://whoshiringtech.com/company/numeris/) | Service Desk Analyst | Toronto | 15d | [Apply](https://jobs.lever.co/numeris/b50d0ac7-84e0-4fa0-a2c9-d7e69692d3a3) |
+| [bgcengineering](https://whoshiringtech.com/company/bgcengineering/) | Intermediate IT Specialist | Fredericton | 17d | [Apply](https://bgcengineering.bamboohr.com/careers/552) |
+| [Lone Wolf Technologies](https://whoshiringtech.com/company/lone-wolf-technologies/) | IT Operations Associate | Cambridge | 21d | [Apply](https://jobs.lever.co/lwolf/a99ffcbd-44cf-4392-be1b-e4ae3dd8cb46) |
+| [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Technical Support Technician | Toronto | 21d | 🚧 Closed |
+| [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Technical Support Technician | Toronto | 23d | 🚧 Closed |
+| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Service Desk Consultant - Spanish Bilingual Overnight | Remote \(Canada\) | 24d | 🚧 Closed |
+| [Long View Systems](https://whoshiringtech.com/company/long-view-systems/) | Service Desk Consultant - French | Remote \(Canada\) | 1mo | 🚧 Closed |
+| [Tecsys Inc.](https://whoshiringtech.com/company/tecsys-inc/) | Technical Support Analyst | Montreal | 1mo | 🚧 Closed |
+| [Bertelsmann](https://whoshiringtech.com/company/bertelsmann/) | IT Onsite Support Technician | Canada | 1mo | 🚧 Closed |
+| [Global Relay](https://whoshiringtech.com/company/global-relay/) | Support Specialist, Technical Support - L1 | Vancouver | 1mo | 🚧 Closed |
+| [Elk Valley Resources](https://whoshiringtech.com/company/elk-valley-resources/) | Technician, Desktop Support | Canada | 1mo | 🚧 Closed |
+| [Amii](https://whoshiringtech.com/company/amii/) | Junior System Administrator | Edmonton | 1mo | 🚧 Closed |
+| [Versapay](https://whoshiringtech.com/company/versapay/) | Technical Support Specialist | Remote \(Canada\) | 1mo | 🚧 Closed |
+| [Armstrong Fluid Technology](https://whoshiringtech.com/company/armstrong-fluid-technology/) | Technical Support Representative – RSEC Team \(Canada\) | Toronto | 1mo | [Apply](https://armstrongfluidtechnology.bamboohr.com/careers/1065) |
+| [University Health Network](https://whoshiringtech.com/company/university-health-network/) | Digital Technician \(IT Service Desk Agent\) | Toronto | 1mo | 🚧 Closed |
+| [Relic Entertainment](https://whoshiringtech.com/company/relic-entertainment/) | Helpdesk Support Specialist \(fixed term – 12 months\) | Vancouver | 1mo | [Apply](https://relicentertainment.bamboohr.com/careers/43) |
+| [Workleap](https://whoshiringtech.com/company/workleap/) | IT Support Technician \(6-month Contract\) | Montreal | 2mo | 🚧 Closed |
+| [Ivalua](https://whoshiringtech.com/company/ivalua/) | Représentant Support Helpdesk | Montreal | 2mo | 🚧 Closed |
+| [Ivalua](https://whoshiringtech.com/company/ivalua/) | Helpdesk Support Representative | Montreal | 2mo | 🚧 Closed |
+| [Jobs for Humanity](https://whoshiringtech.com/company/jobs-for-humanity/) | IT Specialist | Vancouver \(remote OK\) | 2mo | 🚧 Closed |
+| [Valsoft Corporation](https://whoshiringtech.com/company/valsoft-corporation/) | Représentant\(e\) du soutien technique / Technical Support Representative | Remote \(Canada\) | 2mo | 🚧 Closed |
 
 <a name="newgrad-data-ai"></a>
 ### 🤖 Data Science, AI & Machine Learning (4)

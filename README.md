@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**30 internships and co-ops** and **26 new grad and entry-level jobs** as of December 26, 2026.
+**28 internships and co-ops** and **26 new grad and entry-level jobs** as of December 26, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -11,10 +11,10 @@ Every open software, data, cloud, security, QA and IT internship and entry-level
 
 Star this repo to keep it handy. 🚧 **Closed** means the employer took the job down; 📦 **Archived** means the job was posted more than 90 days ago and may be closed. Nothing is ever removed, so this list is a full record of every job that appeared.
 
-## Browse 30 internships and co-ops by category
+## Browse 28 internships and co-ops by category
 
-- 💻 [Software Engineering](#intern-software) (13)
-- 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (12)
+- 💻 [Software Engineering](#intern-software) (12)
+- 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (11)
 - 🔧 [Hardware & Embedded](#intern-hardware) (3)
 - 🧪 [QA & Testing](#intern-qa) (1)
 - 🛠️ [IT & Support](#intern-it-support) (1)
@@ -38,7 +38,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 ## Internships and co-ops
 
 <a name="intern-software"></a>
-### 💻 Software Engineering (13)
+### 💻 Software Engineering (12)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Flight Software Engineering Intern \(May 2027\) \(4 months\) | Toronto | 17d | 🚧 Closed |
 | [Kepler Communications](https://whoshiringtech.com/company/kepler-communications/) | Systems Engineering Intern \(May 2027\) \(8-16 months\) | Toronto | 18d | 🚧 Closed |
 | [Tecsys Inc.](https://whoshiringtech.com/company/tecsys-inc/) | Intern - Developer | Montreal | 1mo | 🚧 Closed |
-| [Brave](https://whoshiringtech.com/company/brave/) | Software Development Intern - Waterloo University - Web3 Core | Canada | 1mo | [Apply](https://job-boards.greenhouse.io/brave/jobs/8412532) |
+| [Brave](https://whoshiringtech.com/company/brave/) | Software Development Intern - Waterloo University - Web3 Core | Canada | 1mo | 🚧 Closed |
 | [AON3D Careers](https://whoshiringtech.com/company/aon3d-careers/) | Software Developer Intern | Montreal | 1mo | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
 | [Workstream](https://whoshiringtech.com/company/workstream/) | Full Stack Engineer Intern | Vancouver | 1mo | 🚧 Closed |
 | [Roblox](https://whoshiringtech.com/company/roblox/) | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver | 1mo | 🚧 Closed |
@@ -94,7 +94,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Stripe](https://whoshiringtech.com/company/stripe/) | Software Engineer, Intern \(Summer\) | Toronto | 3mo | 📦 Archived |
 
 <a name="intern-data-ai"></a>
-### 🤖 Data Science, AI & Machine Learning (12)
+### 🤖 Data Science, AI & Machine Learning (11)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher- AI Agents | Montreal | 1mo | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1) |
 | [Picton Mahoney Asset Management](https://whoshiringtech.com/company/picton-mahoney-asset-management/) | Intern, Data Engineer \(Winter 2027\) - 8 Months | Toronto | 2mo | 🚧 Closed |
 | [Volga Partners](https://whoshiringtech.com/company/volga-partners/) | Family Medicine Specialist/Student SME - AI Model Evaluation \(Canada\) | Remote \(Canada\) | 2mo | 🚧 Closed |
-| [Capital de Recherche Tower](https://whoshiringtech.com/company/capital-de-recherche-tower/) | Stagiaire en machine learning / Machine Learning Intern | Montreal | 2mo | [Apply](https://www.tower-research.ca/postes-vacants/?gh_jid=8286965) |
+| [Capital de Recherche Tower](https://whoshiringtech.com/company/capital-de-recherche-tower/) | Stagiaire en machine learning / Machine Learning Intern | Montreal | 2mo | 🚧 Closed |
 | [Tower Research Capital](https://whoshiringtech.com/company/tower-research-capital/) | Stagiaire en machine learning / Machine Learning Intern | Montreal | 2mo | 🚧 Closed |
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Intern Researcher- Audio, Speech & Acoustic AI | Markham | 2mo | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-audio-speech-acoustic-ai) |
 | [ProCogia](https://whoshiringtech.com/company/procogia/) | LLM Research Intern \(December 2026 to April 2027\) | Vancouver | 2mo | 🚧 Closed |

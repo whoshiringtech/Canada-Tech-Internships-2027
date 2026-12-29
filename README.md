@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**39 internships and co-ops** and **48 new grad and entry-level jobs** as of December 29, 2026.
+**39 internships and co-ops** and **49 new grad and entry-level jobs** as of December 29, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -23,11 +23,11 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 - 📱 [Product & Program](#intern-product) (0)
 - 🧩 [Other Tech](#intern-other) (0)
 
-## Browse 48 new grad and entry-level jobs by category
+## Browse 49 new grad and entry-level jobs by category
 
 - 🤖 [Data Science, AI & Machine Learning](#newgrad-data-ai) (14)
 - 💻 [Software Engineering](#newgrad-software) (11)
-- 🛠️ [IT & Support](#newgrad-it-support) (9)
+- 🛠️ [IT & Support](#newgrad-it-support) (10)
 - ☁️ [Cloud & DevOps](#newgrad-cloud-devops) (7)
 - 🔐 [Security](#newgrad-security) (4)
 - 🧪 [QA & Testing](#newgrad-qa) (1)
@@ -277,10 +277,11 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Konrad](https://whoshiringtech.com/company/konrad/) | Mobile Developer \(Entry Level\) | Toronto | 4mo | 🚧 Closed |
 
 <a name="newgrad-it-support"></a>
-### 🛠️ IT & Support (9)
+### 🛠️ IT & Support (10)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| [Allied](https://whoshiringtech.com/company/allied/) | Analyst, Service Desk | Toronto | Today | [Apply](https://jobs.lever.co/alliedreit/7c6d4792-87ab-44b9-bb45-7a9681a74d5c) |
 | [Geotab](https://whoshiringtech.com/company/geotab/) | Technical Support Specialist - Bilingual Spanish | Toronto | 5d | [Apply](https://job-boards.greenhouse.io/geotab/jobs/5514009008) |
 | [Geotab](https://whoshiringtech.com/company/geotab/) | Technical Support Specialist - Bilingual French | Toronto | 5d | [Apply](https://job-boards.greenhouse.io/geotab/jobs/5514027008) |
 | [Solink](https://whoshiringtech.com/company/solink/) | Technical Support Representative | Ottawa \(remote OK\) | 7d | [Apply](https://jobs.ashbyhq.com/solink/71d5d4c4-407c-4a07-b2be-0f83b7d7f92a) |

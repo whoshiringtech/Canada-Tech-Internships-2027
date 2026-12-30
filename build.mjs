@@ -1,9 +1,10 @@
 // Builds README.md from Who's Hiring's live job data (Canadian internships, co-ops and new grad jobs).
 // Runs every morning in GitHub Actions after whoshiringtech.com refreshes.
 import fs from "node:fs/promises";
+import { fetchWithRetry } from "./submissions.mjs";
 
 const SITE = "https://whoshiringtech.com";
-const res = await fetch(`${SITE}/data/jobs.json`, { headers: { "User-Agent": "canada-tech-internships list builder" } });
+const res = await fetchWithRetry(`${SITE}/data/jobs.json`, { headers: { "User-Agent": "canada-tech-internships list builder" } });
 if (!res.ok) throw new Error(`jobs.json ${res.status}`);
 const { jobs, built } = await res.json();
 if (!Array.isArray(jobs)) throw new Error("jobs.json has no job list");

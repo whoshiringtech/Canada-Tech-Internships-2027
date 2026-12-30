@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**39 internships and co-ops** and **49 new grad and entry-level jobs** as of December 30, 2026.
+**39 internships and co-ops** and **50 new grad and entry-level jobs** as of December 30, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -23,10 +23,10 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 - 📱 [Product & Program](#intern-product) (0)
 - 🧩 [Other Tech](#intern-other) (0)
 
-## Browse 49 new grad and entry-level jobs by category
+## Browse 50 new grad and entry-level jobs by category
 
 - 🤖 [Data Science, AI & Machine Learning](#newgrad-data-ai) (14)
-- 💻 [Software Engineering](#newgrad-software) (11)
+- 💻 [Software Engineering](#newgrad-software) (12)
 - 🛠️ [IT & Support](#newgrad-it-support) (10)
 - ☁️ [Cloud & DevOps](#newgrad-cloud-devops) (7)
 - 🔐 [Security](#newgrad-security) (4)
@@ -235,11 +235,12 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Docebo](https://whoshiringtech.com/company/docebo/) | Data Engineer I | Toronto \(remote OK\) | 3mo | 📦 Archived |
 
 <a name="newgrad-software"></a>
-### 💻 Software Engineering (11)
+### 💻 Software Engineering (12)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | [Affirm](https://whoshiringtech.com/company/affirm/) | Software Engineer I | Remote \(Canada\) | 8d | 🚧 Closed |
+| [Achievers](https://whoshiringtech.com/company/achievers/) | Junior Software Engineer | Toronto | 9d | [Apply](https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed) |
 | [INSTALILY.AI](https://whoshiringtech.com/company/instalily-ai/) | Software Engineer I, General - Toronto | Toronto | 13d | [Apply](https://job-boards.greenhouse.io/instalilyai/jobs/4421635009) |
 | [Roblox](https://whoshiringtech.com/company/roblox/) | \[2027\] Software Engineer, Rendering - Early Career | Vancouver | 15d | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
 | [Amplitude](https://whoshiringtech.com/company/amplitude/) | Software Engineer I, Session Replay - Product Engineering | Vancouver | 16d | [Apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc) |

@@ -2,7 +2,7 @@
 
 Every open software, data, cloud, security, QA and IT internship and entry-level job in Canada that we can find, pulled straight from company career pages, plus jobs readers send in (we check each one). Updated every 6 hours.
 
-**38 internships and co-ops** and **49 new grad and entry-level jobs** as of December 31, 2026.
+**37 internships and co-ops** and **49 new grad and entry-level jobs** as of December 31, 2026.
 
 - Search all of them, plus US and remote jobs, at **[whoshiringtech.com](https://whoshiringtech.com)**
 - Get new matches by email every Monday, free: **[job alerts](https://whoshiringtech.com/alerts/)**
@@ -11,10 +11,10 @@ Every open software, data, cloud, security, QA and IT internship and entry-level
 
 Star this repo to keep it handy. 🚧 **Closed** means the employer took the job down; 📦 **Archived** means the job was posted more than 90 days ago and may be closed. Nothing is ever removed, so this list is a full record of every job that appeared.
 
-## Browse 38 internships and co-ops by category
+## Browse 37 internships and co-ops by category
 
 - 🤖 [Data Science, AI & Machine Learning](#intern-data-ai) (17)
-- 💻 [Software Engineering](#intern-software) (15)
+- 💻 [Software Engineering](#intern-software) (14)
 - 🔧 [Hardware & Embedded](#intern-hardware) (3)
 - 🔐 [Security](#intern-security) (1)
 - 🧪 [QA & Testing](#intern-qa) (1)
@@ -84,7 +84,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Huawei](https://whoshiringtech.com/company/huawei/) | Co-op Researcher – Agentic AI | Markham | 4mo | 📦 Archived |
 
 <a name="intern-software"></a>
-### 💻 Software Engineering (15)
+### 💻 Software Engineering (14)
 
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
@@ -109,7 +109,7 @@ Star this repo to keep it handy. 🚧 **Closed** means the employer took the job
 | [Botpress Technologies Inc.](https://whoshiringtech.com/company/botpress-technologies-inc/) | Software Developer Intern - WINTER 2027 | Montreal | 1mo | 🚧 Closed |
 | [Xradar](https://whoshiringtech.com/company/xradar/) | Software Engineer Co-op | Burnaby | 2mo | 🚧 Closed |
 | [Nasdaq](https://whoshiringtech.com/company/nasdaq/) | Co-op 2026 - Back End Software Developer Intern | Toronto | 2mo | 🚧 Closed |
-| [TELUS Digital](https://whoshiringtech.com/company/telus-digital/) | Software Engineering Intern/Co-op \(Canada\) - Summer 2027 | Vancouver \(remote OK\) | 2mo | [Apply](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) |
+| [TELUS Digital](https://whoshiringtech.com/company/telus-digital/) | Software Engineering Intern/Co-op \(Canada\) - Summer 2027 | Vancouver \(remote OK\) | 2mo | 🚧 Closed |
 | [Rivian and Volkswagen Group Technologies](https://whoshiringtech.com/company/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern - Vehicle Controls \(May - December 2027\) | Vancouver \(remote OK\) | 2mo | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0) |
 | [Rivian and Volkswagen Group Technologies](https://whoshiringtech.com/company/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern - Connected Systems \(May - December 2027\) | Vancouver \(remote OK\) | 2mo | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec) |
 | [Rivian and Volkswagen Group Technologies](https://whoshiringtech.com/company/rivian-and-volkswagen-group-technologies/) | Software Engineering Intern - Applications, Infotainment & Mobile \(May - December 2027\) | Toronto \(remote OK\) | 2mo | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b) |
